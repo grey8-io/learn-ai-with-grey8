@@ -7,7 +7,32 @@ noncommercial use only.
 
 This page explains, in plain language, how Grey8 reads "noncommercial" for this
 course. If what you plan to do is not covered here, ask us at
-**hello@grey8.io** before you start. We say yes to most requests.
+**hello@grey8.io** before you start.
+
+Copyright (c) 2026 Grey8 Technologies Private Limited.
+
+---
+
+## Which files are which
+
+- **Software - AGPL-3.0 ([`LICENSE`](LICENSE)):** all source code, including
+  `tutor/`, `platform/`, `ace/`, `docker/`, `scripts/`, `local-dev/`, and every
+  source code file (for example `*.py`, `*.ts`, `*.tsx`, `*.js`, `*.sh`) wherever
+  it lives, including exercise starter, solution and test code under
+  `curriculum/` and starter code under `projects/`.
+- **Course content - CC BY-NC-SA 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)):**
+  everything under `curriculum/` that is not a source code file (lesson text
+  `content.md`, `quiz.json`, `rubric.md`, `hints.json`, and the generated
+  `manifest.json` and `curriculum_index.json`), the project briefs in
+  `projects/*/README.md`, and the course text in `docs/course-guide.md`.
+
+Content published before the CC BY-NC-SA 4.0 license was adopted remains
+available under the license it was originally published with. The new license
+applies from the commit that adopted it onward.
+
+Permissions beyond the scope of CC BY-NC-SA 4.0, including commercial licenses,
+are available from Grey8 at **hello@grey8.io**. The "Grey8" name and logo are not
+covered by either license; see [`TRADEMARKS.md`](TRADEMARKS.md).
 
 ---
 
