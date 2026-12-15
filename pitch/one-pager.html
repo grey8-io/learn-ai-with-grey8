@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learn AI With Grey8 - Programme Overview</title>
+<style>
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1f2937; margin: 0; }
+  h1 { font-size: 20pt; margin: 0; color: #111827; }
+  .sub { font-size: 10.5pt; color: #4b5563; margin: 2px 0 8px; }
+  .facts { display: flex; gap: 6px; margin: 6px 0 10px; }
+  .fact { flex: 1; background: #f3f4f6; border-radius: 6px; padding: 5px 6px; text-align: center; }
+  .fact b { display: block; font-size: 13pt; color: #4c1d95; }
+  .fact span { font-size: 8pt; color: #4b5563; }
+  h2 { font-size: 11.5pt; color: #4c1d95; border-bottom: 2px solid #ede9fe; padding-bottom: 2px; margin: 11px 0 5px; }
+  p { margin: 0 0 5px; }
+  ul { margin: 0 0 5px; padding-left: 16px; }
+  li { margin-bottom: 2px; }
+  table { width: 100%; border-collapse: collapse; margin: 3px 0 6px; font-size: 8.9pt; }
+  th { background: #ede9fe; color: #4c1d95; text-align: left; padding: 4px 5px; }
+  td { border-bottom: 1px solid #e5e7eb; padding: 3.5px 5px; vertical-align: top; }
+  .stages { display: flex; gap: 7px; }
+  .stage { flex: 1; border: 1px solid #e5e7eb; border-top: 4px solid #8b5cf6; border-radius: 6px; padding: 6px 8px; }
+  .stage h3 { margin: 0 0 1px; font-size: 10.5pt; color: #111827; }
+  .stage .meta { font-size: 8.3pt; color: #6b7280; margin-bottom: 4px; }
+  .stage .lbl { font-weight: 600; color: #374151; }
+  .page2 { page-break-before: always; }
+  .note { font-size: 8.5pt; color: #4b5563; }
+  .contact { margin-top: 10px; background: #f3f4f6; border-radius: 6px; padding: 7px 9px; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<h1>Learn AI With Grey8</h1>
+<div class="sub">A self-hostable AI engineering bootcamp with a local AI tutor - from first line of Python to deployed AI agents.</div>
+
+<div class="facts">
+  <div class="fact"><b>12</b><span>progressive phases</span></div>
+  <div class="fact"><b>35</b><span>lessons, each with quiz + graded exercise</span></div>
+  <div class="fact"><b>15</b><span>capstone projects</span></div>
+  <div class="fact"><b>~28 hrs</b><span>guided lesson time</span></div>
+  <div class="fact"><b>0</b><span>cloud API keys required</span></div>
+</div>
+
+<h2>What the programme is</h2>
+<ul>
+  <li><b>Hands-on, evidence-based learning.</b> Every lesson follows the same loop: read the content, pass a quiz (70%+), then submit a coding exercise that is auto-graded - pytest tests (60%) plus an AI rubric review (40%). A lesson is complete only when it has been passed; there is no "mark as complete" button.</li>
+  <li><b>Socratic AI tutor on every page.</b> A local LLM tutor guides learners with questions rather than answers, knows the current lesson and exercise, and adapts to each learner's progress. Three levels of progressive hints, and a study-only solution reveal after 5 failed attempts, mean nobody stays stuck.</li>
+  <li><b>Runs entirely on your own machines.</b> The tutor uses a local model via Ollama, so learner code, prompts and conversations are not sent to any third-party AI provider. It runs on a laptop (4 GB RAM minimum, 8 GB+ recommended, no GPU needed) or as one Docker Compose stack on a shared server for a whole cohort.</li>
+  <li><b>Open and auditable.</b> Curriculum, grading logic and tutor prompts are public on GitHub and can be reviewed before adoption. The code is AGPL-3.0; the course content is CC BY-NC-SA 4.0 (noncommercial use). Learners can work anonymously, or sign in (optional, self-hosted) for multi-device and team progress tracking.</li>
+  <li><b>Skip what they already know.</b> Experienced staff can go straight to a lesson's quiz and exercise; passing them completes the lesson, so seniors are not forced through beginner material.</li>
+</ul>
+
+<h2>Three learning stages - who each one is for</h2>
+<div class="stages">
+  <div class="stage">
+    <h3>1. Foundations</h3>
+    <div class="meta">Phases 1-3 | 9 lessons | ~7 hrs | easy</div>
+    <p><span class="lbl">For:</span> employees new to programming or AI - business and data analysts, QA and support engineers, project and product managers, fresh graduates. No prior coding needed.</p>
+    <p><span class="lbl">Covers:</span> dev environment (terminal, Git, VS Code), Python fundamentals, files and APIs, how machine learning and LLMs work, tokenization, AI ethics.</p>
+    <p><span class="lbl">Outcome:</span> can read and write basic Python and reason about what AI can and cannot do.</p>
+  </div>
+  <div class="stage">
+    <h3>2. Builder</h3>
+    <div class="meta">Phases 4-8 | 14 lessons | ~12 hrs | medium-hard</div>
+    <p><span class="lbl">For:</span> working software developers and data engineers moving into AI application development.</p>
+    <p><span class="lbl">Covers:</span> building LLM apps, prompt engineering (system prompts, JSON output, few-shot, chain of thought), embeddings and vector search, RAG over documents, AI agents with tool use and multi-agent patterns.</p>
+    <p><span class="lbl">Outcome:</span> can build AI assistants, document Q&amp;A and agent workflows on company data.</p>
+  </div>
+  <div class="stage">
+    <h3>3. Production</h3>
+    <div class="meta">Phases 9-12 | 12 lessons | ~10 hrs | medium-hard</div>
+    <p><span class="lbl">For:</span> senior engineers, tech leads and architects responsible for shipping and running AI systems.</p>
+    <p><span class="lbl">Covers:</span> async AI backends with FastAPI, production middleware, token and cost management, caching and batching, latency profiling, Docker deployment, monitoring and observability, architecture and testing strategy.</p>
+    <p><span class="lbl">Outcome:</span> can take an AI prototype to a reliable, cost-aware, observable service.</p>
+  </div>
+</div>
+<p class="note" style="margin-top:5px">Stages are sequential, but each employee can start at their own level using the quiz-and-exercise skip path.</p>
+
+<div class="page2"></div>
+<h2>Capstone projects mapped to corporate workflows</h2>
+<p>The 15 capstones come with starter code and use local models, so teams can try each pattern on their own internal documents and code without that data leaving their machines.</p>
+<table>
+  <tr><th style="width:26%">Capstone</th><th style="width:11%">Stage</th><th>Corporate workflow it addresses</th></tr>
+  <tr><td>01 AI Chatbot</td><td>Builder</td><td>Base for an internal helpdesk or HR/IT FAQ assistant with conversation memory</td></tr>
+  <tr><td>11 AI Email Assistant</td><td>Builder</td><td>Turning bullet points into professional customer or internal emails; consistent tone across teams</td></tr>
+  <tr><td>02 Document QA</td><td>Builder</td><td>Asking questions of policies, contracts, SOPs and manuals stored as PDFs</td></tr>
+  <tr><td>05 RAG Knowledge Base</td><td>Builder</td><td>Assistant over internal wikis, runbooks and onboarding notes</td></tr>
+  <tr><td>04 Semantic Search Engine</td><td>Builder</td><td>Finding tickets, documents or past solutions by meaning rather than exact keywords</td></tr>
+  <tr><td>06 Multi-Agent Pipeline</td><td>Builder</td><td>Research -> draft -> review chains for reports, proposals and content</td></tr>
+  <tr><td>03 Code Review Agent</td><td>Builder</td><td>Automated first-pass review of code before human review</td></tr>
+  <tr><td>10 Local Copilot</td><td>Builder</td><td>Code completion for teams that cannot send source code to external services</td></tr>
+  <tr><td>13 AI Testing Framework</td><td>Builder</td><td>Generating pytest tests for legacy or under-tested code</td></tr>
+  <tr><td>07 AI-Powered API</td><td>Production</td><td>Shared internal service for summarising, classifying (e.g. ticket triage) and generating text</td></tr>
+  <tr><td>08 Streaming Chat App</td><td>Production</td><td>Responsive chat front end for internal assistants</td></tr>
+  <tr><td>09 AI Content Moderator</td><td>Production</td><td>Screening user-generated content or outbound communication as safe / warning / unsafe</td></tr>
+  <tr><td>12 Image Description Service</td><td>Production</td><td>Describing images for catalogue tagging, asset libraries and accessibility alt-text</td></tr>
+  <tr><td>14 Model Evaluation Dashboard</td><td>Production</td><td>Comparing models on latency and quality before choosing one - evidence for AI governance</td></tr>
+  <tr><td>15 Full-Stack AI SaaS</td><td>Production</td><td>End-to-end internal AI tool: RAG backend, API and web front end, deployable with Docker</td></tr>
+</table>
+<p class="note">Capstones are learning projects with guided TODOs, not finished products. Their value is that employees practise real enterprise patterns end-to-end and leave with working prototypes they can adapt.</p>
+
+<h2>Ways to run it</h2>
+<ul>
+  <li><b>Self-paced:</b> employees install it on their own laptops and learn at their own pace, with the AI tutor and auto-grader as constant support.</li>
+  <li><b>Cohort on a shared server:</b> one Docker Compose stack serves a group, with optional self-hosted sign-in for tracking cohort progress.</li>
+  <li><b>With Grey8:</b> instructor-led cohort programmes and proctored certification (exams drawn from the same graded exercises) are available from Grey8.</li>
+  <li><b>Licensing:</b> free for a company training its own employees. Training providers who charge clients or learners for training built on this course need a commercial licence from Grey8: hello@grey8.io.</li>
+</ul>
+
+<div class="contact">
+  <b>Contact:</b> hello@grey8.io &nbsp;|&nbsp; linkedin.com/company/grey8-io &nbsp;|&nbsp; Source: github.com/grey8-io/learn-ai-with-grey8
+</div>
+
+</body>
+</html>

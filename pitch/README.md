@@ -8,6 +8,13 @@ Stakeholder decks for the two target audiences of **Learn AI With Grey8**.
 |------|----------|--------|
 | [university-deck.md](university-deck.md) | HoDs, Deans, Faculty (CSE / AIML / Data Science departments) | Draft v1 |
 | [enterprise-deck.md](enterprise-deck.md) | CHROs, L&D heads, CTOs, engineering managers | Draft v1 |
+| [one-pager.html](one-pager.html) | Training companies / L&D - 2-page overview: 3 learning stages by employee level, capstones mapped to corporate workflows | Draft v1 |
+
+The one-pager is plain HTML with print CSS. Export it to an A4 PDF with headless Chrome:
+
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --print-to-pdf="$PWD\pitch\build\grey8-one-pager.pdf" "file:///$PWD/pitch/one-pager.html"
+```
 
 Both decks share **slides 1, 3, 4, 6** (the core: what the course is, how a lesson works, service-line positioning). Slides **2, 5, 7–12** are audience-specific — including a per-audience problem framing (slide 2) and a per-audience deployment-view diagram (slide 5).
 
