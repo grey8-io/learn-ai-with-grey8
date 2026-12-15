@@ -161,6 +161,27 @@ export default function Navigation() {
             </div>
           )}
         </div>
+
+        {/* Source + license notice (AGPL-3.0 section 13 source offer) */}
+        <div className="border-t border-slate-700/50 px-4 py-3 text-[11px] leading-relaxed text-slate-500">
+          <a
+            href="https://github.com/grey8-io/learn-ai-with-grey8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-slate-300"
+          >
+            Source code
+          </a>
+          {" - "}
+          <a
+            href="https://github.com/grey8-io/learn-ai-with-grey8#license"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-slate-300"
+          >
+            AGPL-3.0 / CC BY-NC-SA 4.0
+          </a>
+        </div>
       </aside>
     </>
   );

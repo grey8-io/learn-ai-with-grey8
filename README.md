@@ -4,6 +4,13 @@ A self-driving, open-source AI bootcamp powered by a local LLM tutor -- learn by
 
 **12 phases | 35 lessons | 15 projects | ~28 hours | 100% local**
 
+> [!IMPORTANT]
+> **Free to learn. Not free to sell.**
+> The course content (lessons, quizzes, rubrics, hints, project briefs) is licensed for **noncommercial use only** ([CC BY-NC-SA 4.0](LICENSE-CONTENT)).
+> **You may not use this course to run paid training, bootcamps, coaching, cohorts, placement programs, or resold courses without written consent from Grey8.**
+> Learners, study groups, universities teaching their own students, and companies training their own staff are welcome - no permission needed.
+> For commercial licensing, contact **hello@grey8.io**. Details: [COMMERCIAL-USE.md](COMMERCIAL-USE.md) | [License](#license) | [Trademarks](TRADEMARKS.md)
+
 ## Why This Exists
 
 Most AI tutorials teach theory or require expensive cloud API keys. This bootcamp is different:
@@ -142,7 +149,7 @@ npx docsify-cli serve docs --port 4000   # Serve docs locally
 
 ## About Grey8
 
-This bootcamp is built and maintained by Grey8, an AI talent and training company. The curriculum, code, and tutor are free and open-source under AGPL-3.0 — and will stay that way.
+This bootcamp is built and maintained by Grey8, an AI talent and training company. The course is free to learn from - and will stay that way. The platform code is open source under AGPL-3.0; the course content is free for noncommercial use under CC BY-NC-SA 4.0 (see [License](#license)).
 
 Grey8 has plans to offer paid services for learners and teams who want them: proctored certification, candidate placement with hiring partners, enterprise cohort training, and AI consulting. None will be required to use this bootcamp — the free experience is complete on its own.
 
@@ -154,6 +161,14 @@ Please read [docs/contributing.md](docs/contributing.md) before opening a PR.
 
 ## License
 
-This project is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
+This repository uses two licenses:
 
-You are free to use, modify, and distribute this software. If you run a modified version as a network service, you must make your source code available under the same license. The "Grey8" name and branding are trademarks and may not be used in derivative works without permission.
+| What | License | File |
+|------|---------|------|
+| **Software** - tutor, platform, ACE CLI, Docker, scripts, and all source code files (including exercise starter/solution/test code) | [GNU AGPL-3.0](LICENSE) | [`LICENSE`](LICENSE) |
+| **Course content** - lesson text, quizzes, rubrics, hints, project briefs, course guide | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | [`LICENSE-CONTENT`](LICENSE-CONTENT) |
+
+- **Learning is free.** Individuals, study groups, schools and universities teaching their own enrolled students, and companies training their own staff can use the course at no cost.
+- **Selling training built on this course needs a commercial license.** That includes paid bootcamps, coaching, cohorts, placement programs, and courses resold on other platforms. See [`COMMERCIAL-USE.md`](COMMERCIAL-USE.md) or write to hello@grey8.io.
+- **The software is AGPL-3.0.** You may use it commercially, but if you run a modified version as a network service you must publish your source code under the same license.
+- **"Grey8" is a trademark.** Forks must use their own name, and only Grey8 issues "Grey8 Certified" credentials. See [`TRADEMARKS.md`](TRADEMARKS.md).

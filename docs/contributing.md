@@ -18,8 +18,11 @@ licenses. Without it, we could not include community contributions in those
 offerings.
 
 **Inbound license:** unless you state otherwise in writing, every contribution
-you submit is provided under the terms of both the AGPL-3.0 [`LICENSE`](../LICENSE)
-and the [`CLA`](../CLA.md).
+you submit is provided under the terms of the [`CLA`](../CLA.md) and of the
+license that covers the files you change: AGPL-3.0 ([`LICENSE`](../LICENSE)) for
+source code, and CC BY-NC-SA 4.0 ([`LICENSE-CONTENT`](../LICENSE-CONTENT)) for
+course content (lesson text, quizzes, rubrics, hints, project briefs). See
+[`COMMERCIAL-USE.md`](../COMMERCIAL-USE.md) and [`TRADEMARKS.md`](../TRADEMARKS.md).
 
 **How to sign:** when you open a PR, an automated check posts a comment if you
 haven't signed yet. Reply on the PR with exactly:
