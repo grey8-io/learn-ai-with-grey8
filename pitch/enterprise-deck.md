@@ -30,10 +30,10 @@ style: |
 
 # Learn AI With Grey8
 
-## An Open-Source AI Bootcamp · Local LLM Tutor
+## A Self-Hostable AI Bootcamp · Local LLM Tutor
 
 **12 phases · 15 projects · 35 lessons**
-No vendor API keys · Self-hostable · AGPL-3.0
+No vendor API keys · Self-hostable - code AGPL-3.0, content CC BY-NC-SA 4.0
 
 ---
 
@@ -60,7 +60,7 @@ No vendor API keys · Self-hostable · AGPL-3.0
 - **12 progressive phases** — Python → ML → Deep Learning → LLMs → RAG → Agents → Deployment
 - **35 structured lessons** — each with content + quiz + graded exercise
 - **15 capstone projects** with starter code in the `projects/` directory of the public repo
-- **AGPL-3.0** — full source readable, forkable, auditable on GitHub
+- **Open on GitHub** - code under AGPL-3.0; course content under CC BY-NC-SA 4.0 (noncommercial use)
 
 ---
 
@@ -117,7 +117,7 @@ flowchart TB
 
 ## The Six Service Lines
 
-- **Train** — this course; open-source, free, no licensing fee
+- **Train** — this course; free for training your own staff
 - **Assess** — technical evaluations using the same exercises
 - **Proctor** — timed, monitored exams · passing earns a Grey8 certificate
 - **Place** — match certified candidates with employers
@@ -133,7 +133,7 @@ Enterprises typically engage with **Bootcamp + Place + Assess + Consulting**.
 - **For existing teams** — a self-hostable upskilling platform: structured curriculum, AI tutor, auto-grading · no SaaS contract, no per-seat license
 - **For hiring needs** — candidates who completed the bootcamp and passed the proctored assessment have a verifiable, auditable skill record
 - **For regulated environments** — the platform runs entirely inside your network; the local LLM means student prompts and code never leave the perimeter
-- All curriculum, grading logic, and tutor prompts are **open source** — your team can read them before adopting
+- All curriculum, grading logic, and tutor prompts are **public on GitHub** - your team can read them before adopting
 
 ---
 
@@ -141,7 +141,7 @@ Enterprises typically engage with **Bootcamp + Place + Assess + Consulting**.
 
 - **Local LLM only** — student code, prompts, and tutor conversations are processed by the local Ollama instance · they do not transit to OpenAI, Anthropic, Google, or any third party
 - **Self-hosted Supabase** — optional progress and auth storage runs in your environment; nothing routes through a Grey8 server
-- **AGPL-3.0 source** — every component reviewable by your security team
+- **Public source** - every component reviewable by your security team
 
 **Honest scope:**
 - The **Proctor service** (used only for certification exams) runs on Grey8-hosted infrastructure — it is opt-in and not required to use the bootcamp
@@ -151,7 +151,7 @@ Enterprises typically engage with **Bootcamp + Place + Assess + Consulting**.
 
 ## Three Engagement Models
 
-- **Self-paced platform deployment** — install the open-source platform in your environment; teams progress at their own pace · no fee
+- **Self-paced platform deployment** — install the platform in your environment; your own employees progress at their own pace - no fee. Selling training built on the course to others needs a commercial license from Grey8
 - **Cohort training (Bootcamp)** — instructor-led, scheduled programs for 10–30 engineers · scoped per engagement
 - **Talent pipeline (Place)** — hire developers from the certified pool · pre-validated against the same auto-grader your team can run
 

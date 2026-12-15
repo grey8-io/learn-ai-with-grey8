@@ -30,10 +30,10 @@ style: |
 
 # Learn AI With Grey8
 
-## An Open-Source AI Bootcamp · Local LLM Tutor
+## A Self-Hostable AI Bootcamp · Local LLM Tutor
 
 **12 phases · 15 projects · 35 lessons**
-No vendor API keys · Runs on lab hardware · AGPL-3.0
+No vendor API keys · Runs on lab hardware - code AGPL-3.0, content CC BY-NC-SA 4.0
 
 ---
 
@@ -58,7 +58,7 @@ No vendor API keys · Runs on lab hardware · AGPL-3.0
 - **12 progressive phases** — Python → ML → Deep Learning → LLMs → RAG → Agents → Deployment
 - **35 structured lessons** — each with content + quiz + graded exercise
 - **15 capstone projects** with starter code in the `projects/` directory of the public repo
-- **AGPL-3.0** — full source readable, forkable, auditable on GitHub
+- **Open on GitHub** - code under AGPL-3.0; course content under CC BY-NC-SA 4.0 (noncommercial use)
 
 ---
 
@@ -115,7 +115,7 @@ flowchart TB
 
 ## The Six Service Lines
 
-- **Train** — this course; open-source, free, no licensing fee
+- **Train** — this course; free for teaching your own enrolled students
 - **Assess** — technical evaluations using the same exercises
 - **Proctor** — timed, monitored exams · passing earns a Grey8 certificate
 - **Place** — match certified candidates with employers
@@ -131,7 +131,7 @@ Universities typically engage with **Train + Proctor + Place**.
 - A complete 12-phase curriculum already authored (`curriculum/` in the public repo)
 - Curriculum schema documented (`curriculum/schema.json`) — faculty add, edit, remove lessons via the ACE CLI
 - One platform deployment serves a full department (Docker Compose stack)
-- **No per-student or per-seat fee · no API consumption charges**
+- **No per-student or per-seat fee, no API consumption charges** - for your own enrolled students, with no separate fee charged for this course. Separately paid programs need a commercial license
 
 ---
 
@@ -175,7 +175,7 @@ Universities typically engage with **Train + Proctor + Place**.
 - **No vendor API keys** to manage, rotate, or leak
 - **Anonymous-by-default** — no account required; localStorage progress
 - **Sign-in is optional and self-hosted** — Supabase runs in your environment, not on a vendor cloud
-- **AGPL-3.0** — every component readable and auditable
+- **Public source** - every component readable and auditable
 
 **Honest tradeoffs:** Docker + 4GB RAM required · model must be pre-pulled for offline use · the Proctor service (used only for certification) is the one piece on Grey8-hosted infrastructure.
 

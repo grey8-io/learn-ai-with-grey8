@@ -4,7 +4,7 @@
 
 **Learn AI With Grey8** is a self-driving, open-source AI bootcamp powered by a local LLM tutor. Learners build 15 real projects across 12 progressive phases — from Python basics to deploying AI agents — with zero cloud API keys required. A Socratic AI tutor (running locally via Ollama) guides learners, grades exercises, and provides progressive hints.
 
-Licensed under AGPL-3.0.
+Split license: code (including exercise code) is AGPL-3.0 (`LICENSE`); course content (lesson text, quizzes, rubrics, hints, project briefs, course guide) is CC BY-NC-SA 4.0 (`LICENSE-CONTENT`). Paid training built on the content needs a commercial license from Grey8. File scope: `COMMERCIAL-USE.md`. Name and logo: `TRADEMARKS.md`. Never describe the whole course as AGPL-3.0.
 
 ### Tech Stack
 
@@ -426,7 +426,7 @@ All contributions are covered by a CLA (`CLA.md`) so the project can stay open u
 - Enforced by **CLA Assistant Lite** (`.github/workflows/cla.yml`) — contributors sign by commenting `I have read the CLA Document and I hereby sign the CLA` on their PR
 - Signatures are stored **in-repo** at `signatures/version1/cla.json` (no external SaaS)
 - Requires a repo secret `PERSONAL_ACCESS_TOKEN` (Contents + Pull requests read/write) so the bot can record signatures under branch protection
-- Inbound license: contributions are provided under both AGPL-3.0 and the CLA unless the contributor states otherwise in writing
+- Inbound license: contributions are provided under the CLA and the license covering the files changed (AGPL-3.0 for code, CC BY-NC-SA 4.0 for course content) unless the contributor states otherwise in writing
 
 ### Issue Templates
 
@@ -638,7 +638,7 @@ The platform is designed to run on machines with as little as 4 GB RAM. Hardware
 > every Grey8 repo relates. This block is only *this repo's* edges.
 
 - **What this is:** Open-source AI bootcamp (curriculum, Socratic tutor, cohorts). The demand
-  side of the talent loop. AGPL-3.0.
+  side of the talent loop. Code AGPL-3.0; course content CC BY-NC-SA 4.0.
 - **Depends on:** nothing (standalone).
 - **Feeds / depended on by:** `grey8-talent` reuses this repo's **curriculum** (via
   `TALENT_CURRICULUM_DIR`) and shares its Supabase. The loop is
