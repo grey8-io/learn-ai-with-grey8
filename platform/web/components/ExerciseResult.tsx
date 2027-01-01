@@ -34,11 +34,14 @@ export default function ExerciseResult({ result, attemptCount }: ExerciseResultP
   const passedTests = tests.filter((t) => t.passed);
   const totalTests = tests.length;
   const passedCount = passedTests.length;
+  // `result.passed` only means the score reached the pass mark, so a failed
+  // test can still be present. Show the success view only when none failed.
+  const allClear = result.passed && failedTests.length === 0;
 
   return (
     <div
       className={`rounded-xl border p-4 ${
-        result.passed
+        allClear
           ? "border-emerald-600/30 bg-emerald-600/5"
           : "border-red-600/30 bg-red-600/5"
       }`}
@@ -46,7 +49,7 @@ export default function ExerciseResult({ result, attemptCount }: ExerciseResultP
       {/* Score header */}
       <div className="flex items-center justify-between mb-3">
         <div className="flex items-center gap-3">
-          {result.passed ? (
+          {allClear ? (
             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-emerald-600/20 text-emerald-400">
               <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
@@ -61,8 +64,10 @@ export default function ExerciseResult({ result, attemptCount }: ExerciseResultP
           )}
           <div>
             <h3 className="text-sm font-semibold text-slate-100">
-              {result.passed
-                ? "All Tests Passed!"
+              {allClear
+                ? totalTests > 0
+                  ? "All Tests Passed!"
+                  : "Passed!"
                 : `${passedCount}/${totalTests} Tests Passed`}
             </h3>
             <p className="text-xs text-slate-400">
@@ -89,7 +94,7 @@ export default function ExerciseResult({ result, attemptCount }: ExerciseResultP
         />
       </div>
 
-      {result.passed ? (
+      {allClear ? (
         <>
           {/* Success: show passed tests + AI feedback */}
           {passedTests.length > 0 && (
