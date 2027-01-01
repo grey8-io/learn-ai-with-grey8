@@ -15,6 +15,7 @@ on:
       - "projects/**"
       - "tutor/**"
       - "ace/**"
+      - ".github/workflows/pytest.yml"
 
 permissions:
   contents: read
@@ -52,6 +53,26 @@ jobs:
       - name: Run curriculum exercise tests
         run: |
           pytest curriculum --tb=short -q --import-mode=importlib
+
+  tutor-tests:
+    name: Tutor tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: tutor/pyproject.toml
+
+      - name: Install tutor
+        run: pip install -e "./tutor[dev]"
+
+      - name: Run tutor tests
+        working-directory: tutor
+        run: pytest tests --tb=short -q
 
   project-tests:
     name: Capstone project tests
