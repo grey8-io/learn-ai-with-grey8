@@ -38,9 +38,38 @@ def _estimate_tokens(text: str) -> int:
 
 # ---- Loaders ----------------------------------------------------------------
 
+def canonical_lesson_id(lesson_id: str) -> str:
+    """Turn the web app's URL form into the manifest form.
+
+    "phase-02--lesson-01" -> "phase-02/lesson-01". Other forms are unchanged.
+    """
+    return lesson_id.replace("--", "/")
+
+
+def resolve_lesson_dir(lesson_id: str) -> Path:
+    """Return the lesson's directory, looked up in the manifest.
+
+    Accepts the URL form and the manifest form. Anything not in the manifest
+    is treated as a directory path under the curriculum folder.
+    """
+    canonical = canonical_lesson_id(lesson_id)
+    try:
+        manifest = json.loads(
+            (_CURRICULUM_DIR / "manifest.json").read_text(encoding="utf-8")
+        )
+    except (json.JSONDecodeError, OSError):
+        manifest = {}
+
+    for phase in manifest.get("phases", []):
+        for lesson in phase.get("lessons", []):
+            if lesson["id"] == canonical and lesson.get("content_file"):
+                return (_CURRICULUM_DIR / lesson["content_file"]).parent
+    return _CURRICULUM_DIR / lesson_id
+
+
 def load_lesson_content(lesson_id: str) -> str:
     """Load the content.md file for a given lesson_id."""
-    content_path = _CURRICULUM_DIR / lesson_id / "content.md"
+    content_path = resolve_lesson_dir(lesson_id) / "content.md"
     if content_path.exists():
         return content_path.read_text(encoding="utf-8")
     return ""
@@ -161,6 +190,8 @@ def _build_roadmap(lesson_id: str, manifest_path: Path | None = None) -> str:
     except (json.JSONDecodeError, OSError):
         return ""
 
+    lesson_id = canonical_lesson_id(lesson_id)
+
     # Find current lesson position
     all_lessons = []
     current_phase_num = 0
@@ -193,7 +224,7 @@ def _build_roadmap(lesson_id: str, manifest_path: Path | None = None) -> str:
 
 def _load_exercise_context(lesson_id: str) -> str:
     """Load exercise-specific context: TODO comments from starter and test names."""
-    base = _CURRICULUM_DIR / lesson_id / "exercises" / "ex-01"
+    base = resolve_lesson_dir(lesson_id) / "exercises" / "ex-01"
 
     parts = []
 
